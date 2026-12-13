@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ApriFinance</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Главная</string>
+    <string name="nav_transactions">История</string>
+    <string name="nav_planning">План</string>
+    <string name="nav_split">Сплит</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Добро пожаловать в ApriFinance</string>
+    <string name="onboarding_subtitle">Приватный учёт финансов на устройстве с умным дневным лимитом.</string>
+    <string name="onboarding_step_language">Язык интерфейса</string>
+    <string name="onboarding_step_currency">Основная валюта отчётности</string>
+    <string name="onboarding_step_account">Первый счёт</string>
+    <string name="onboarding_account_name_label">Название счёта</string>
+    <string name="onboarding_account_name_default">Основная карта</string>
+    <string name="onboarding_balance_label">Начальный баланс</string>
+    <string name="onboarding_next">Продолжить</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_finish">Начать работу</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_total_balance">Общий баланс</string>
+    <string name="dashboard_privacy_toggle">Скрыть или показать суммы</string>
+    <string name="dashboard_safe_to_spend">Можно потратить сегодня</string>
+    <string name="dashboard_daily_limit">Дневной лимит: %1$s</string>
+    <string name="dashboard_spent_today">Потрачено сегодня: %1$s</string>
+    <string name="dashboard_days_left">До конца периода: %1$d дн.</string>
+    <string name="dashboard_accounts">Счета</string>
+    <string name="dashboard_add_account">Добавить</string>
+    <string name="dashboard_quick_templates">Быстрые шаблоны</string>
+    <string name="dashboard_recent_transactions">Последние операции</string>
+    <string name="dashboard_see_all">Все</string>
+    <string name="dashboard_empty_transactions">Операций пока нет. Нажмите +, чтобы добавить первый расход или доход.</string>
+    <string name="dashboard_empty_templates">Сохраните шаблон при добавлении операции для ввода в 1 тап.</string>
+
+    <!-- Add Account Dialog -->
+    <string name="add_account_title">Новый счёт</string>
+    <string name="add_account_name">Название счёта</string>
+    <string name="add_account_type">Тип счёта</string>
+    <string name="add_account_currency">Валюта</string>
+    <string name="add_account_balance">Текущий баланс</string>
+    <string name="add_account_include_safe">Учитывать в дневном лимите</string>
+    <string name="account_type_card">Карта</string>
+    <string name="account_type_cash">Наличные</string>
+    <string name="account_type_savings">Накопления</string>
+
+    <!-- Quick Add Transaction -->
+    <string name="tx_add_title">Новая операция</string>
+    <string name="tx_type_expense">Расход</string>
+    <string name="tx_type_income">Доход</string>
+    <string name="tx_type_transfer">Перевод</string>
+    <string name="tx_account">Счёт</string>
+    <string name="tx_target_account">На счёт</string>
+    <string name="tx_category">Категория</string>
+    <string name="tx_merchant_hint">Место или заметка (необязательно)</string>
+    <string name="tx_save_template">Сохранить как шаблон (1 тап)</string>
+    <string name="tx_save">Сохранить</string>
+    <string name="tx_equals">=</string>
+    <string name="tx_clear">C</string>
+
+    <!-- Transactions History -->
+    <string name="history_title">История операций</string>
+    <string name="history_search_hint">Поиск по месту, заметке, категории</string>
+    <string name="history_filter_all">Все</string>
+    <string name="history_empty">Подходящих операций не найдено</string>
+    <string name="history_delete_title">Удалить операцию?</string>
+    <string name="history_delete_message">Баланс счёта будет автоматически пересчитан.</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_save">Сохранить</string>
+
+    <!-- Planning & Forecast -->
+    <string name="planning_title">Планирование и прогноз</string>
+    <string name="planning_tab_cashflow">Прогноз</string>
+    <string name="planning_tab_goals">Цели</string>
+    <string name="planning_tab_subscriptions">Подписки</string>
+    <string name="planning_horizon_days">%1$d дн.</string>
+    <string name="planning_ending_balance">Баланс в конце</string>
+    <string name="planning_lowest_balance">Минимум</string>
+    <string name="planning_overdraft_warning">Риск кассового разрыва %1$s</string>
+    <string name="planning_overdraft_desc">Прогнозный баланс уходит в минус с учётом запланированных платежей.</string>
+    <string name="planning_safe_breakdown">Расчёт безопасного лимита</string>
+    <string name="planning_liquid_balance">Доступный остаток</string>
+    <string name="planning_reserved_obligations">Резерв под платежи</string>
+    <string name="planning_reserved_goals">Резерв под цели</string>
+    <string name="planning_no_events">Добавьте подписки или регулярные платежи для прогноза баланса.</string>
+
+    <!-- Goals -->
+    <string name="goals_add">Новая цель</string>
+    <string name="goals_empty">Целей пока нет. Создайте копилку с автоокруглением трат или долей от доходов.</string>
+    <string name="goals_title_label">Название цели</string>
+    <string name="goals_target_label">Целевая сумма</string>
+    <string name="goals_deadline_months">Срок (месяцев)</string>
+    <string name="goals_no_deadline">Без срока</string>
+    <string name="goals_roundup_label">Округление трат в копилку</string>
+    <string name="goals_roundup_off">Выкл</string>
+    <string name="goals_income_pct_label">Автооткладывание доли от доходов</string>
+    <string name="goals_top_up">Пополнить</string>
+    <string name="goals_top_up_title">Пополнение цели</string>
+    <string name="goals_top_up_amount">Сумма пополнения</string>
+    <string name="goals_badge_roundup">Округление %1$s</string>
+    <string name="goals_badge_income">%1$d%% от дохода</string>
+
+    <!-- Subscriptions & Recurring -->
+    <string name="subs_add">Новый платёж</string>
+    <string name="subs_empty">Регулярных платежей и подписок пока нет.</string>
+    <string name="subs_title_label">Название (Аренда, Netflix, Зарплата)</string>
+    <string name="subs_amount_label">Сумма</string>
+    <string name="subs_period_label">Периодичность</string>
+    <string name="subs_period_daily">Ежедневно</string>
+    <string name="subs_period_weekly">Еженедельно</string>
+    <string name="subs_period_monthly">Ежемесячно</string>
+    <string name="subs_period_yearly">Ежегодно</string>
+    <string name="subs_first_due_days">Ближайший платёж через (дн.)</string>
+    <string name="subs_due_today">Сегодня</string>
+    <string name="subs_overdue">Просрочен</string>
+    <string name="subs_due_in_days">Через %1$d дн.</string>
+    <string name="subs_pay_now">Оплатить</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ru">Русский</string>
+    <string name="settings_theme">Тема оформления</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_base_currency">Основная валюта</string>
+    <string name="settings_privacy_mask">Режим приватности (скрыть суммы)</string>
+    <string name="settings_cycle_day">День начала расчётного периода</string>
+    <string name="settings_cycle_day_value">%1$d-е число месяца</string>
+    <string name="settings_local_notice">100% Local-First: все данные хранятся только на вашем устройстве.</string>
+
+    <!-- Receipt Scanner -->
+    <string name="scanner_title">Сканер чека</string>
+    <string name="scanner_permission_needed">Для сканирования чеков нужен доступ к камере.</string>
+    <string name="scanner_grant_permission">Разрешить камеру</string>
+    <string name="scanner_capture">Снять и распознать</string>
+    <string name="scanner_gallery">Галерея</string>
+    <string name="scanner_paste_text">Вставить текст</string>
+    <string name="scanner_paste_hint">Вставьте текст чека или данные QR</string>
+    <string name="scanner_review_title">Проверка чека</string>
+    <string name="scanner_merchant">Магазин / место</string>
+    <string name="scanner_add_item">Добавить позицию</string>
+    <string name="scanner_item_name">Позиция</string>
+    <string name="scanner_item_price">Цена</string>
+    <string name="scanner_save_expense">Сохранить расход</string>
+    <string name="scanner_send_split">Отправить в Сплит</string>
+    <string name="scanner_empty_notice">Позиции не распознаны. Добавьте позицию вручную или вставьте текст.</string>
+    <string name="scanner_rescan">Переснять</string>
+    <string name="scanner_choose_split_group">Выберите группу Сплита</string>
+
+    <!-- Split Budget -->
+    <string name="split_title">Общий бюджет и Сплит</string>
+    <string name="split_new_group">Новая группа</string>
+    <string name="split_empty_groups">Групп пока нет. Создайте группу для семьи, пары или поездки.</string>
+    <string name="split_group_name">Название группы</string>
+    <string name="split_members_hint">Участники через запятую (первый — вы)</string>
+    <string name="split_members_default">Я, Алина</string>
+    <string name="split_add_expense">Добавить трату</string>
+    <string name="split_expense_title">Название траты</string>
+    <string name="split_paid_by">Кто оплатил</string>
+    <string name="split_settlements_title">Кто кому должен</string>
+    <string name="split_all_settled">Всё рассчитано! Переводы не нужны.</string>
+    <string name="split_owes">%1$s → %2$s</string>
+    <string name="split_share">Поделиться</string>
+    <string name="split_expenses_title">Траты группы</string>
+    <string name="split_no_expenses">В этой группе пока нет трат.</string>
+
+    <!-- Bank Push Inbox & Statement Import -->
+    <string name="import_title">Банки и выписки</string>
+    <string name="import_tab_inbox">Push / SMS</string>
+    <string name="import_tab_statement">Выписки</string>
+    <string name="import_paste_sms">Вставить SMS / Push</string>
+    <string name="import_paste_sms_hint">Вставьте текст уведомления (напр. Покупка 12.50 AZN Bravo)</string>
+    <string name="import_inbox_empty">Входящих банковских уведомлений пока нет.</string>
+    <string name="import_confirm">Подтвердить</string>
+    <string name="import_ignore">Скрыть</string>
+    <string name="import_pick_file">Выбрать CSV / XLSX / PDF</string>
+    <string name="import_statement_hint">Выберите выписку банка. Дедупликация защищает от повторного импорта уже добавленных операций.</string>
+    <string name="import_col_date">Колонка даты</string>
+    <string name="import_col_amount">Колонка суммы</string>
+    <string name="import_col_desc">Колонка описания</string>
+    <string name="import_rows_ready">Готово к импорту: %1$d операций</string>
+    <string name="import_run">Импортировать</string>
+    <string name="import_result">Импортировано %1$d, пропущено дублей: %2$d</string>
+    <string name="settings_bank_import">Push банков и импорт выписок</string>
+
+    <!-- AI Analytics & What-If & Widget -->
+    <string name="widget_description">Безопасный дневной лимит и быстрый ввод расхода</string>
+    <string name="analytics_title">ИИ-аналитика и «Что если?»</string>
+    <string name="analytics_ai_card_title">On-Device ИИ-сводка</string>
+    <string name="analytics_source_gemini">Gemini Nano (на устройстве)</string>
+    <string name="analytics_source_local">Локальный движок</string>
+    <string name="analytics_refresh">Обновить</string>
+    <string name="analytics_income_30d">Доходы (30 дн.)</string>
+    <string name="analytics_expense_30d">Расходы (30 дн.)</string>
+    <string name="analytics_savings_rate">Норма сбережений: %1$d%%</string>
+    <string name="analytics_categories_title">Траты по категориям (30 дн.)</string>
+    <string name="analytics_anomalies_title">Аномалии трат</string>
+    <string name="analytics_leaks_title">Скрытые утечки</string>
+    <string name="analytics_leak_detail">%1$d× за 30 дн. · в среднем %2$s</string>
+    <string name="whatif_title">Симулятор «Что если?»</string>
+    <string name="whatif_cut_expense">Сократить траты в мес.: %1$s</string>
+    <string name="whatif_extra_income">Доп. доход в мес.: %1$s</string>
+    <string name="whatif_goal_label">Выбранная цель</string>
+    <string name="whatif_months_saved">Цель быстрее на %1$d мес.</string>
+    <string name="whatif_yearly_extra">+%1$s / год</string>
+    <string name="whatif_daily_boost">+%1$s / день к лимиту</string>
+
+    <!-- Security & Encrypted Backup -->
+    <string name="lock_enter_pin">Введите PIN-код</string>
+    <string name="lock_wrong_pin">Неверный PIN-код</string>
+    <string name="lock_biometric_title">Вход в ApriFinance</string>
+    <string name="lock_biometric_subtitle">Используйте отпечаток или лицо для входа</string>
+    <string name="settings_security_title">Защита входа и биометрия</string>
+    <string name="settings_app_lock">Защита 4-значным PIN-кодом</string>
+    <string name="settings_biometric">Вход по биометрии</string>
+    <string name="settings_set_pin_title">Установить 4-значный PIN</string>
+    <string name="settings_set_pin_hint">4 цифры</string>
+    <string name="settings_backup_title">Зашифрованный бэкап (.aprifin)</string>
+    <string name="settings_backup_desc">Снимок всех счетов, операций, целей и сплитов с шифрованием AES-256-GCM.</string>
+    <string name="settings_backup_export">Экспорт бэкапа</string>
+    <string name="settings_backup_restore">Восстановить</string>
+    <string name="settings_backup_password_title">Пароль для бэкапа</string>
+    <string name="settings_backup_password_hint">Введите пароль шифрования</string>
+    <string name="settings_backup_export_ok">Зашифрованный бэкап сохранён.</string>
+    <string name="settings_backup_restore_ok">Данные успешно восстановлены.</string>
+    <string name="settings_backup_error">Ошибка: неверный пароль или повреждённый файл.</string>
+    <string name="settings_verify_pin_disable">Введите текущий PIN для отключения</string>
+    <string name="settings_backup_confirm_password">Повторите пароль</string>
+    <string name="settings_backup_password_mismatch">Пароли не совпадают</string>
+    <string name="dashboard_local_badge">100% Локально</string>
+  <string name="dashboard_action_scan">Скан чека</string>
+  <string name="dashboard_action_import">Выписка</string>
+  <string name="dashboard_action_insights">Инсайты</string>
+  <string name="dashboard_action_subs">Подписки</string>
+    <string name="scanner_default_receipt">Чек</string>
+    <string name="scanner_error_read_image">Не удалось прочитать изображение</string>
+    <string name="scanner_error_camera">Камера недоступна</string>
+    <string name="scanner_error_capture">Ошибка съёмки</string>
+    <string name="import_error_pdf_empty">Операции в PDF не найдены</string>
+    <string name="import_error_parse">Не удалось разобрать файл выписки</string>
+    <string name="split_total_spent">Всего по группе</string>
+    <string name="split_members_count">Участников: %1$d</string>
+    <string name="split_add_member">Участник</string>
+    <string name="split_member_name">Имя участника</string>
+    <string name="split_settle_up">Погасить</string>
+    <string name="split_settlement_title">Расчёт: %1$s → %2$s</string>
+    <string name="split_mode_equal">Поровну</string>
+    <string name="split_mode_custom">Свои суммы</string>
+    <string name="split_participants">На кого делить</string>
+    <string name="split_remaining_to_assign">Осталось распределить: %1$s</string>
+    <string name="split_delete_group_title">Удалить группу?</string>
+    <string name="split_delete_group_msg">Все участники и траты этой группы будут удалены.</string>
+    <string name="subs_screen_title">Подписки</string>
+    <string name="subs_monthly_spend">Расходы в месяц</string>
+    <string name="subs_yearly_spend">В год: %1$s</string>
+    <string name="subs_active_count">Активных: %1$d</string>
+    <string name="subs_due_tomorrow">Завтра</string>
+    <string name="subs_reminders_btn">Уведомления</string>
+    <string name="subs_filter_active">Активные</string>
+    <string name="subs_filter_paused">На паузе</string>
+    <string name="subs_empty_new">Подписок пока нет. Добавьте Netflix, Spotify или интернет, чтобы контролировать списания и получать пуши.</string>
+    <string name="subs_paused_badge">Пауза</string>
+    <string name="subs_reminders_off_short">Выкл</string>
+    <string name="subs_mark_paid">Оплачено</string>
+    <string name="subs_pause">Пауза</string>
+    <string name="subs_resume">Возобновить</string>
+    <string name="subs_edit">Изменить</string>
+    <string name="subs_name_hint">Сервис (например, Netflix)</string>
+    <string name="subs_amount_hint">Сумма</string>
+    <string name="subs_period_quarterly">Раз в 3 мес.</string>
+    <string name="subs_presets_label">Популярные сервисы</string>
+    <string name="subs_next_due_date">Следующее списание: %1$s</string>
+    <string name="subs_trial_label">Пробный период (Trial)</string>
+    <string name="subs_note_hint">Заметка или где отменить (необязательно)</string>
+    <string name="subs_reminders_individual_title">Push-напоминания</string>
+    <string name="subs_reminder_mode_default">Общие</string>
+    <string name="subs_reminder_mode_custom">Свои</string>
+    <string name="subs_reminder_mode_off">Выкл</string>
+    <string name="subs_reminder_inherits">По общим настройкам: %1$s</string>
+    <string name="subs_remind_7d">За 7 дн.</string>
+    <string name="subs_remind_3d">За 3 дн.</string>
+    <string name="subs_remind_1d">За 1 дн.</string>
+    <string name="subs_remind_0d">В день оплаты</string>
+    <string name="subs_reminders_global_title">Уведомления о подписках</string>
+    <string name="subs_reminders_master_switch">Включить push-уведомления</string>
+    <string name="subs_reminders_default_days_label">Напоминать по умолчанию</string>
+    <string name="subs_reminders_hour_label">Время отправки</string>
+    <string name="subs_test_notif_btn">Отправить тестовый пуш</string>
+    <string name="subs_test_notif_sent">Тестовое уведомление отправлено</string>
+    <string name="subs_notif_permission_needed">Разрешите уведомления в настройках системы</string>
+    <string name="subs_delete_title">Удалить подписку?</string>
+    <string name="subs_delete_message">Удалить «%1$s» из списка подписок?</string>
+    <string name="subs_notif_channel_name">Напоминания о подписках</string>
+    <string name="subs_notif_channel_desc">Локальные уведомления перед списанием за подписки</string>
+    <string name="subs_notif_title_today">Сегодня списание: %1$s</string>
+    <string name="subs_notif_title_tomorrow">Завтра списание: %1$s</string>
+    <string name="subs_notif_title_days">%1$s: списание через %2$d дн.</string>
+    <string name="subs_notif_body">Сумма: %1$s</string>
+    <string name="subs_notif_body_with_account">Сумма: %1$s · %2$s</string>
+    <string name="subs_action_mark_paid">Отметить оплаченной</string>
+    <string name="lock_too_many_attempts">Слишком много попыток. Повторите через %1$d сек.</string>
+    <string name="tx_edit_title">Редактировать операцию</string>
+    <string name="tx_note_hint">Место или получатель</string>
+    <string name="tx_extra_note_hint">Дополнительная заметка</string>
+    <string name="scanner_edit_item">Изменить позицию</string>
+    <string name="account_edit_title">Редактировать счёт</string>
+    <string name="account_delete_title">Удалить счёт?</string>
+    <string name="account_delete_message">Удалить счёт «%1$s»?</string>
+    <string name="settings_categories_title">Свои категории</string>
+    <string name="settings_categories_empty">Своих категорий пока нет. Добавьте нужные ниже.</string>
+    <string name="settings_category_add">Новая категория</string>
+    <string name="settings_category_name">Название категории</string>
+    <string name="settings_rates_title">Курсы валют (к 1 USD)</string>
+    <string name="settings_rate_value">Курс к 1 USD</string>
+</resources>

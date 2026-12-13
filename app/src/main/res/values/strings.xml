@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ApriFinance</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_transactions">History</string>
+    <string name="nav_planning">Plan</string>
+    <string name="nav_split">Split</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Welcome to ApriFinance</string>
+    <string name="onboarding_subtitle">Private, local-first personal finance with smart daily limits.</string>
+    <string name="onboarding_step_language">Interface language</string>
+    <string name="onboarding_step_currency">Primary reporting currency</string>
+    <string name="onboarding_step_account">First account</string>
+    <string name="onboarding_account_name_label">Account name</string>
+    <string name="onboarding_account_name_default">Main Card</string>
+    <string name="onboarding_balance_label">Starting balance</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_finish">Start using ApriFinance</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_total_balance">Total balance</string>
+    <string name="dashboard_privacy_toggle">Toggle privacy mask</string>
+    <string name="dashboard_safe_to_spend">Safe to spend today</string>
+    <string name="dashboard_daily_limit">Daily limit: %1$s</string>
+    <string name="dashboard_spent_today">Spent today: %1$s</string>
+    <string name="dashboard_days_left">%1$d days left in cycle</string>
+    <string name="dashboard_accounts">Accounts</string>
+    <string name="dashboard_add_account">Add</string>
+    <string name="dashboard_quick_templates">Quick templates</string>
+    <string name="dashboard_recent_transactions">Recent transactions</string>
+    <string name="dashboard_see_all">See all</string>
+    <string name="dashboard_empty_transactions">No transactions yet. Tap + to log your first expense or income.</string>
+    <string name="dashboard_empty_templates">Save a template when adding a transaction for 1-tap entry.</string>
+
+    <!-- Add Account Dialog -->
+    <string name="add_account_title">New account</string>
+    <string name="add_account_name">Account name</string>
+    <string name="add_account_type">Account type</string>
+    <string name="add_account_currency">Currency</string>
+    <string name="add_account_balance">Current balance</string>
+    <string name="add_account_include_safe">Include in Safe-to-Spend</string>
+    <string name="account_type_card">Card</string>
+    <string name="account_type_cash">Cash</string>
+    <string name="account_type_savings">Savings</string>
+
+    <!-- Quick Add Transaction -->
+    <string name="tx_add_title">Add transaction</string>
+    <string name="tx_type_expense">Expense</string>
+    <string name="tx_type_income">Income</string>
+    <string name="tx_type_transfer">Transfer</string>
+    <string name="tx_account">Account</string>
+    <string name="tx_target_account">To account</string>
+    <string name="tx_category">Category</string>
+    <string name="tx_merchant_hint">Merchant or note (optional)</string>
+    <string name="tx_save_template">Save as 1-tap template</string>
+    <string name="tx_save">Save</string>
+    <string name="tx_equals">=</string>
+    <string name="tx_clear">C</string>
+
+    <!-- Transactions History -->
+    <string name="history_title">Transactions</string>
+    <string name="history_search_hint">Search merchant, note, category</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_empty">No matching transactions</string>
+    <string name="history_delete_title">Delete transaction?</string>
+    <string name="history_delete_message">The account balance will be automatically adjusted.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+
+    <!-- Planning & Forecast -->
+    <string name="planning_title">Planning &amp; Forecast</string>
+    <string name="planning_tab_cashflow">Cash-Flow</string>
+    <string name="planning_tab_goals">Goals</string>
+    <string name="planning_tab_subscriptions">Subscriptions</string>
+    <string name="planning_horizon_days">%1$d d</string>
+    <string name="planning_ending_balance">Projected balance</string>
+    <string name="planning_lowest_balance">Lowest point</string>
+    <string name="planning_overdraft_warning">Overdraft risk on %1$s</string>
+    <string name="planning_overdraft_desc">Projected balance drops below zero based on your scheduled bills.</string>
+    <string name="planning_safe_breakdown">Safe-to-Spend Breakdown</string>
+    <string name="planning_liquid_balance">Liquid balance</string>
+    <string name="planning_reserved_obligations">Reserved obligations</string>
+    <string name="planning_reserved_goals">Reserved for goals</string>
+    <string name="planning_no_events">Add subscriptions or recurring bills to project your balance.</string>
+
+    <!-- Goals -->
+    <string name="goals_add">Add goal</string>
+    <string name="goals_empty">No savings goals yet. Create one with automatic round-ups or percentage of income.</string>
+    <string name="goals_title_label">Goal name</string>
+    <string name="goals_target_label">Target amount</string>
+    <string name="goals_deadline_months">Deadline (months)</string>
+    <string name="goals_no_deadline">No deadline</string>
+    <string name="goals_roundup_label">Auto round-up on expenses</string>
+    <string name="goals_roundup_off">Off</string>
+    <string name="goals_income_pct_label">Auto-save percentage of income</string>
+    <string name="goals_top_up">Top up</string>
+    <string name="goals_top_up_title">Top up goal</string>
+    <string name="goals_top_up_amount">Amount to add</string>
+    <string name="goals_badge_roundup">Round-up %1$s</string>
+    <string name="goals_badge_income">%1$d%% of income</string>
+
+    <!-- Subscriptions & Recurring -->
+    <string name="subs_add">Add payment</string>
+    <string name="subs_empty">No recurring payments or subscriptions yet.</string>
+    <string name="subs_title_label">Title (e.g. Rent, Netflix, Salary)</string>
+    <string name="subs_amount_label">Amount</string>
+    <string name="subs_period_label">Frequency</string>
+    <string name="subs_period_daily">Daily</string>
+    <string name="subs_period_weekly">Weekly</string>
+    <string name="subs_period_monthly">Monthly</string>
+    <string name="subs_period_yearly">Yearly</string>
+    <string name="subs_first_due_days">First due in (days)</string>
+    <string name="subs_due_today">Due today</string>
+    <string name="subs_overdue">Overdue</string>
+    <string name="subs_due_in_days">In %1$d d</string>
+    <string name="subs_pay_now">Pay</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ru">Русский</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_base_currency">Primary currency</string>
+    <string name="settings_privacy_mask">Privacy mask (hide amounts)</string>
+    <string name="settings_cycle_day">Budget cycle reset day</string>
+    <string name="settings_cycle_day_value">Day %1$d of month</string>
+    <string name="settings_local_notice">100% Local-First: All data stays on your device.</string>
+
+    <!-- Receipt Scanner -->
+    <string name="scanner_title">Scan Receipt</string>
+    <string name="scanner_permission_needed">Camera permission is needed to scan receipts.</string>
+    <string name="scanner_grant_permission">Grant camera access</string>
+    <string name="scanner_capture">Capture &amp; Scan</string>
+    <string name="scanner_gallery">Gallery</string>
+    <string name="scanner_paste_text">Paste text</string>
+    <string name="scanner_paste_hint">Paste receipt text or QR data</string>
+    <string name="scanner_review_title">Review receipt</string>
+    <string name="scanner_merchant">Merchant</string>
+    <string name="scanner_add_item">Add item</string>
+    <string name="scanner_item_name">Item</string>
+    <string name="scanner_item_price">Price</string>
+    <string name="scanner_save_expense">Save expense</string>
+    <string name="scanner_send_split">Send to Split</string>
+    <string name="scanner_empty_notice">No line items recognized yet. Add an item or paste text.</string>
+    <string name="scanner_rescan">Rescan</string>
+    <string name="scanner_choose_split_group">Choose Split group</string>
+
+    <!-- Split Budget -->
+    <string name="split_title">Shared &amp; Split</string>
+    <string name="split_new_group">New group</string>
+    <string name="split_empty_groups">No split groups yet. Create one for family, couple, or a trip.</string>
+    <string name="split_group_name">Group name</string>
+    <string name="split_members_hint">Members (comma-separated, first is you)</string>
+    <string name="split_members_default">Me, Alex</string>
+    <string name="split_add_expense">Add expense</string>
+    <string name="split_expense_title">Expense title</string>
+    <string name="split_paid_by">Paid by</string>
+    <string name="split_settlements_title">Who owes whom</string>
+    <string name="split_all_settled">All settled! No transfers needed.</string>
+    <string name="split_owes">%1$s → %2$s</string>
+    <string name="split_share">Share</string>
+    <string name="split_expenses_title">Group expenses</string>
+    <string name="split_no_expenses">No expenses in this group yet.</string>
+
+    <!-- Bank Push Inbox & Statement Import -->
+    <string name="import_title">Bank Inbox &amp; Import</string>
+    <string name="import_tab_inbox">Push / SMS</string>
+    <string name="import_tab_statement">Statements</string>
+    <string name="import_paste_sms">Paste SMS / Push</string>
+    <string name="import_paste_sms_hint">Paste bank notification text (e.g. Purchase 12.50 AZN Bravo)</string>
+    <string name="import_inbox_empty">No pending bank notifications.</string>
+    <string name="import_confirm">Confirm</string>
+    <string name="import_ignore">Ignore</string>
+    <string name="import_pick_file">Pick CSV / XLSX / PDF</string>
+    <string name="import_statement_hint">Select a bank statement file. Deduplication prevents importing existing transactions twice.</string>
+    <string name="import_col_date">Date col</string>
+    <string name="import_col_amount">Amount col</string>
+    <string name="import_col_desc">Description col</string>
+    <string name="import_rows_ready">%1$d transactions ready to import</string>
+    <string name="import_run">Import transactions</string>
+    <string name="import_result">Imported %1$d, skipped %2$d duplicates</string>
+    <string name="settings_bank_import">Bank Push &amp; Statement Import</string>
+
+    <!-- AI Analytics & What-If & Widget -->
+    <string name="widget_description">Safe-to-Spend daily limit and quick expense entry</string>
+    <string name="analytics_title">AI Analytics &amp; What-If</string>
+    <string name="analytics_ai_card_title">On-Device AI Summary</string>
+    <string name="analytics_source_gemini">Gemini Nano (On-Device)</string>
+    <string name="analytics_source_local">Local Engine</string>
+    <string name="analytics_refresh">Refresh</string>
+    <string name="analytics_income_30d">30d Income</string>
+    <string name="analytics_expense_30d">30d Expense</string>
+    <string name="analytics_savings_rate">Savings rate: %1$d%%</string>
+    <string name="analytics_categories_title">Spending by category (30d)</string>
+    <string name="analytics_anomalies_title">Spending anomalies</string>
+    <string name="analytics_leaks_title">Hidden spending leaks</string>
+    <string name="analytics_leak_detail">%1$d× in 30d · avg %2$s</string>
+    <string name="whatif_title">\"What If?\" Simulator</string>
+    <string name="whatif_cut_expense">Cut monthly expenses: %1$s</string>
+    <string name="whatif_extra_income">Extra monthly income: %1$s</string>
+    <string name="whatif_goal_label">Target goal</string>
+    <string name="whatif_months_saved">Goal faster by %1$d mo</string>
+    <string name="whatif_yearly_extra">+%1$s / year</string>
+    <string name="whatif_daily_boost">+%1$s / day to Safe-to-Spend</string>
+
+    <!-- Security & Encrypted Backup -->
+    <string name="lock_enter_pin">Enter PIN</string>
+    <string name="lock_wrong_pin">Incorrect PIN, try again</string>
+    <string name="lock_biometric_title">Unlock ApriFinance</string>
+    <string name="lock_biometric_subtitle">Use fingerprint or face to unlock</string>
+    <string name="settings_security_title">App Lock &amp; Biometrics</string>
+    <string name="settings_app_lock">Protect with 4-digit PIN</string>
+    <string name="settings_biometric">Unlock with biometrics</string>
+    <string name="settings_set_pin_title">Set 4-digit PIN</string>
+    <string name="settings_set_pin_hint">4 digits</string>
+    <string name="settings_backup_title">Encrypted Backup (.aprifin)</string>
+    <string name="settings_backup_desc">AES-256-GCM encrypted snapshot of all accounts, transactions, goals, and splits.</string>
+    <string name="settings_backup_export">Export backup</string>
+    <string name="settings_backup_restore">Restore backup</string>
+    <string name="settings_backup_password_title">Backup password</string>
+    <string name="settings_backup_password_hint">Enter encryption password</string>
+    <string name="settings_backup_export_ok">Encrypted backup saved successfully.</string>
+    <string name="settings_backup_restore_ok">Backup restored successfully.</string>
+    <string name="settings_backup_error">Failed: wrong password or invalid backup file.</string>
+    <string name="settings_verify_pin_disable">Enter current PIN to disable lock</string>
+    <string name="settings_backup_confirm_password">Confirm password</string>
+    <string name="settings_backup_password_mismatch">Passwords do not match</string>
+    <string name="dashboard_local_badge">100% Local</string>
+  <string name="dashboard_action_scan">Scan</string>
+  <string name="dashboard_action_import">Import</string>
+  <string name="dashboard_action_insights">Insights</string>
+  <string name="dashboard_action_subs">Subs</string>
+    <string name="scanner_default_receipt">Receipt</string>
+    <string name="scanner_error_read_image">Failed to read image</string>
+    <string name="scanner_error_camera">Camera unavailable</string>
+    <string name="scanner_error_capture">Capture failed</string>
+    <string name="import_error_pdf_empty">No transactions found in PDF</string>
+    <string name="import_error_parse">Failed to parse statement file</string>
+    <string name="split_total_spent">Total group spend</string>
+    <string name="split_members_count">%1$d members</string>
+    <string name="split_add_member">Add member</string>
+    <string name="split_member_name">Member name</string>
+    <string name="split_settle_up">Settle</string>
+    <string name="split_settlement_title">Settlement: %1$s → %2$s</string>
+    <string name="split_mode_equal">Equal</string>
+    <string name="split_mode_custom">Custom</string>
+    <string name="split_participants">Split between</string>
+    <string name="split_remaining_to_assign">Remaining: %1$s</string>
+    <string name="split_delete_group_title">Delete group?</string>
+    <string name="split_delete_group_msg">All members and expenses in this group will be removed.</string>
+    <string name="subs_screen_title">Subscriptions</string>
+    <string name="subs_monthly_spend">Monthly spend</string>
+    <string name="subs_yearly_spend">Yearly: %1$s</string>
+    <string name="subs_active_count">%1$d active</string>
+    <string name="subs_due_tomorrow">Tomorrow</string>
+    <string name="subs_reminders_btn">Reminders</string>
+    <string name="subs_filter_active">Active</string>
+    <string name="subs_filter_paused">Paused</string>
+    <string name="subs_empty_new">No subscriptions yet. Add Netflix, Spotify, or internet to track due dates and get reminders.</string>
+    <string name="subs_paused_badge">Paused</string>
+    <string name="subs_reminders_off_short">Off</string>
+    <string name="subs_mark_paid">Paid</string>
+    <string name="subs_pause">Pause</string>
+    <string name="subs_resume">Resume</string>
+    <string name="subs_edit">Edit</string>
+    <string name="subs_name_hint">Service name (e.g. Netflix)</string>
+    <string name="subs_amount_hint">Amount</string>
+    <string name="subs_period_quarterly">Quarterly</string>
+    <string name="subs_presets_label">Popular services</string>
+    <string name="subs_next_due_date">Next charge: %1$s</string>
+    <string name="subs_trial_label">Free trial period</string>
+    <string name="subs_note_hint">Note or cancel link (optional)</string>
+    <string name="subs_reminders_individual_title">Push reminders</string>
+    <string name="subs_reminder_mode_default">Default</string>
+    <string name="subs_reminder_mode_custom">Custom</string>
+    <string name="subs_reminder_mode_off">Off</string>
+    <string name="subs_reminder_inherits">Uses global schedule: %1$s</string>
+    <string name="subs_remind_7d">7 days</string>
+    <string name="subs_remind_3d">3 days</string>
+    <string name="subs_remind_1d">1 day</string>
+    <string name="subs_remind_0d">Due day</string>
+    <string name="subs_reminders_global_title">Subscription reminders</string>
+    <string name="subs_reminders_master_switch">Enable push notifications</string>
+    <string name="subs_reminders_default_days_label">Default notify before payment</string>
+    <string name="subs_reminders_hour_label">Notification time</string>
+    <string name="subs_test_notif_btn">Send test notification</string>
+    <string name="subs_test_notif_sent">Test notification sent</string>
+    <string name="subs_notif_permission_needed">Allow notifications in system settings</string>
+    <string name="subs_delete_title">Delete subscription?</string>
+    <string name="subs_delete_message">Remove %1$s from your subscriptions?</string>
+    <string name="subs_notif_channel_name">Subscription reminders</string>
+    <string name="subs_notif_channel_desc">Local alerts before upcoming subscription charges</string>
+    <string name="subs_notif_title_today">%1$s charges today</string>
+    <string name="subs_notif_title_tomorrow">%1$s charges tomorrow</string>
+    <string name="subs_notif_title_days">%1$s charges in %2$d days</string>
+    <string name="subs_notif_body">Amount: %1$s</string>
+    <string name="subs_notif_body_with_account">Amount: %1$s · %2$s</string>
+    <string name="subs_action_mark_paid">Mark Paid</string>
+    <string name="lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+    <string name="tx_edit_title">Edit transaction</string>
+    <string name="tx_note_hint">Merchant or place</string>
+    <string name="tx_extra_note_hint">Extra note (optional)</string>
+    <string name="scanner_edit_item">Edit item</string>
+    <string name="account_edit_title">Edit account</string>
+    <string name="account_delete_title">Delete account?</string>
+    <string name="account_delete_message">Remove %1$s?</string>
+    <string name="settings_categories_title">Custom categories</string>
+    <string name="settings_categories_empty">No custom categories yet. Add your own below.</string>
+    <string name="settings_category_add">New category</string>
+    <string name="settings_category_name">Category name</string>
+    <string name="settings_rates_title">Exchange rates (per 1 USD)</string>
+    <string name="settings_rate_value">Rate per 1 USD</string>
+</resources>
